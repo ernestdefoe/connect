@@ -413,8 +413,7 @@ class ConnectTest extends TestCase
         [$status, $body] = $this->asUser('POST', '/api/connect-rules', 1, ['data' => ['type' => 'connect-rules', 'attributes' => $rule]]);
         $this->assertSame(422, $status, json_encode($body));
         $this->assertSame('/data/attributes/conditions', $body['errors'][0]['source']['pointer']);
-        // The test forum loads no translations, so the key comes back (the_api_strings_are_translated checks it).
-        $this->assertSame('ernestdefoe-connect.api.invalid_pattern', $body['errors'][0]['detail']);
+        $this->assertSame($this->trans('invalid_pattern'), $body['errors'][0]['detail']);
 
         $rule['conditions'][0]['value'] = '^(sale|wanted)/\\d+';
         [$status, $body] = $this->asUser('POST', '/api/connect-rules', 1, ['data' => ['type' => 'connect-rules', 'attributes' => $rule]]);
@@ -431,7 +430,7 @@ class ConnectTest extends TestCase
         [$status, $body] = $this->asUser('POST', '/api/connect-rules', 1, ['data' => ['type' => 'connect-rules', 'attributes' => $rule]]);
         $this->assertSame(201, $status, json_encode($body));
         $attributes = $body['data']['attributes'];
-        $this->assertSame('ernestdefoe-connect.api.untitled_rule', $attributes['name']);
+        $this->assertSame($this->trans('untitled_rule'), $attributes['name']);
         $this->assertSame([['field' => 'title', 'op' => 'contains', 'value' => 'Sale']], $attributes['conditions']);
         $this->assertSame([['type' => 'add_tag', 'tagId' => '2']], $attributes['actions']);
         $this->assertSame(1, $attributes['runAsUserId'], 'A rule runs as its creator by default');
@@ -547,5 +546,11 @@ class ConnectTest extends TestCase
         foreach (['untitled_rule', 'invalid_pattern'] as $key) {
             $this->assertNotEmpty($locale['ernestdefoe-connect']['api'][$key] ?? null, $key);
         }
+    }
+
+    /** A string as the forum renders it: the raw key on Flarum 2.0 (no strings loaded in tests), the English sentence on 2.x (default-language fallback). */
+    private function trans(string $key, array $params = []): string
+    {
+        return $this->app()->getContainer()->make('translator')->trans('ernestdefoe-connect.api.'.$key, $params);
     }
 }
