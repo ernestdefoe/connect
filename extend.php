@@ -8,7 +8,6 @@
 
 namespace Ernestdefoe\Connect;
 
-use Ernestdefoe\Connect\Api;
 use Ernestdefoe\Connect\Console\CreateKeyCommand;
 use Ernestdefoe\Connect\Listener\DispatchWebhooks;
 use Ernestdefoe\Connect\Middleware\AuthenticateWithConnectKey;
