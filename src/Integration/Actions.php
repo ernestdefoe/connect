@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Integration;
+namespace ErnestDefoe\Connect\Integration;
 
 use Flarum\Api\Client as ApiClient;
 use Flarum\Http\UrlGenerator;

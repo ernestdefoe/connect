@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Connect\Listener;
+namespace ErnestDefoe\Connect\Listener;
 
-use Ernestdefoe\Connect\Rules\Engine as Rules;
-use Ernestdefoe\Connect\Webhook\Dispatcher;
-use Ernestdefoe\Connect\Webhook\Payload;
+use ErnestDefoe\Connect\Rules\Engine as Rules;
+use ErnestDefoe\Connect\Webhook\Dispatcher;
+use ErnestDefoe\Connect\Webhook\Payload;
 use Flarum\Database\AbstractModel;
 use Flarum\Discussion\Event\Started;
 use Flarum\Http\UrlGenerator;

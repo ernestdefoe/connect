@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Webhook;
+namespace ErnestDefoe\Connect\Webhook;
 
 /**
  * The catalog of trigger events Connect can emit. Kept in one place so the

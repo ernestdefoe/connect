@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Model;
+namespace ErnestDefoe\Connect\Model;
 
 use Carbon\Carbon;
 use Flarum\Database\AbstractModel;

@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Connect\Api\Resource;
+namespace ErnestDefoe\Connect\Api\Resource;
 
-use Ernestdefoe\Connect\Model\Rule;
-use Ernestdefoe\Connect\Rules\ActionRegistry;
-use Ernestdefoe\Connect\Rules\Conditions;
-use Ernestdefoe\Connect\Webhook\EventRegistry;
+use ErnestDefoe\Connect\Model\Rule;
+use ErnestDefoe\Connect\Rules\ActionRegistry;
+use ErnestDefoe\Connect\Rules\Conditions;
+use ErnestDefoe\Connect\Webhook\EventRegistry;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;

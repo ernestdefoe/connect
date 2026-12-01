@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Connect\Rules;
+namespace ErnestDefoe\Connect\Rules;
 
-use Ernestdefoe\Connect\Support\Tags;
+use ErnestDefoe\Connect\Support\Tags;
 
 /**
  * Catalog of Rules actions — what an automation can DO when it fires. Each entry

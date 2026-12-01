@@ -30,12 +30,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Connect\\": "src/"
-        }
+            "ErnestDefoe\\Connect\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Connect\\Tests\\": "tests/"
+            "ErnestDefoe\\Connect\\Tests\\": "tests/"
         }
     },
     "extra": {

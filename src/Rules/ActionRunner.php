@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Connect\Rules;
+namespace ErnestDefoe\Connect\Rules;
 
-use Ernestdefoe\Connect\Http\SafeUrl;
+use ErnestDefoe\Connect\Http\SafeUrl;
 use Flarum\Api\Client as ApiClient;
 use Flarum\Discussion\Discussion;
 use Flarum\User\User;

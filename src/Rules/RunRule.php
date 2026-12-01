@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Connect\Rules;
+namespace ErnestDefoe\Connect\Rules;
 
 use Carbon\Carbon;
-use Ernestdefoe\Connect\Model\Rule;
-use Ernestdefoe\Connect\Support\Admins;
+use ErnestDefoe\Connect\Model\Rule;
+use ErnestDefoe\Connect\Support\Admins;
 use Flarum\Queue\AbstractJob;
 use Flarum\User\User;
 

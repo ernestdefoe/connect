@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Http;
+namespace ErnestDefoe\Connect\Http;
 
 /**
  * Guards every outbound call Connect makes to a URL someone else chose (webhook

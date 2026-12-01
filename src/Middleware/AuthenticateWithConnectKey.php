@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Connect\Middleware;
+namespace ErnestDefoe\Connect\Middleware;
 
-use Ernestdefoe\Connect\Model\ApiKey;
-use Ernestdefoe\Connect\Webhook\Audience;
+use ErnestDefoe\Connect\Model\ApiKey;
+use ErnestDefoe\Connect\Webhook\Audience;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

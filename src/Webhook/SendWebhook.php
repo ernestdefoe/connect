@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Connect\Webhook;
+namespace ErnestDefoe\Connect\Webhook;
 
-use Ernestdefoe\Connect\Http\SafeUrl;
-use Ernestdefoe\Connect\Model\Hook;
+use ErnestDefoe\Connect\Http\SafeUrl;
+use ErnestDefoe\Connect\Model\Hook;
 use Flarum\Queue\AbstractJob;
 use GuzzleHttp\Client;
 use Illuminate\Support\Str;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Support;
+namespace ErnestDefoe\Connect\Support;
 
 use Flarum\Discussion\Discussion;
 

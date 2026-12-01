@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Connect\Api\Resource;
+namespace ErnestDefoe\Connect\Api\Resource;
 
-use Ernestdefoe\Connect\Model\Hook;
+use ErnestDefoe\Connect\Model\Hook;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;

@@ -6,11 +6,11 @@
  * Licensed under the MIT license.
  */
 
-namespace Ernestdefoe\Connect;
+namespace ErnestDefoe\Connect;
 
-use Ernestdefoe\Connect\Console\CreateKeyCommand;
-use Ernestdefoe\Connect\Listener\DispatchWebhooks;
-use Ernestdefoe\Connect\Middleware\AuthenticateWithConnectKey;
+use ErnestDefoe\Connect\Console\CreateKeyCommand;
+use ErnestDefoe\Connect\Listener\DispatchWebhooks;
+use ErnestDefoe\Connect\Middleware\AuthenticateWithConnectKey;
 use Flarum\Extend;
 use Flarum\Http\Middleware\CheckCsrfToken;
 

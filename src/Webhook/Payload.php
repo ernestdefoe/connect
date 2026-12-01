@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Connect\Webhook;
+namespace ErnestDefoe\Connect\Webhook;
 
-use Ernestdefoe\Connect\Support\Tags;
+use ErnestDefoe\Connect\Support\Tags;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\User\User;

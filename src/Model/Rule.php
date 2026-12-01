@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Model;
+namespace ErnestDefoe\Connect\Model;
 
 use Flarum\Database\AbstractModel;
 use Flarum\User\User;

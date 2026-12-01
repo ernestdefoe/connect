@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Support;
+namespace ErnestDefoe\Connect\Support;
 
 use Flarum\Group\Group;
 use Flarum\User\User;

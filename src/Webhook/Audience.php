@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Webhook;
+namespace ErnestDefoe\Connect\Webhook;
 
 use Carbon\Carbon;
 use Flarum\Database\AbstractModel;

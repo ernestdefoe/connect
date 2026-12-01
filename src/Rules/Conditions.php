@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Connect\Rules;
+namespace ErnestDefoe\Connect\Rules;
 
 /**
  * Evaluates a rule's conditions against a fired event's payload. Conditions are

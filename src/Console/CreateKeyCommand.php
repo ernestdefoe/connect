@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Connect\Console;
+namespace ErnestDefoe\Connect\Console;
 
-use Ernestdefoe\Connect\Model\ApiKey;
-use Ernestdefoe\Connect\Support\Admins;
+use ErnestDefoe\Connect\Model\ApiKey;
+use ErnestDefoe\Connect\Support\Admins;
 use Flarum\User\User;
 use Illuminate\Console\Command;
 

@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Connect\Integration;
+namespace ErnestDefoe\Connect\Integration;
 
-use Ernestdefoe\Connect\Http\SafeUrl;
-use Ernestdefoe\Connect\Model\ApiKey;
-use Ernestdefoe\Connect\Model\Hook;
-use Ernestdefoe\Connect\Webhook\EventRegistry;
+use ErnestDefoe\Connect\Http\SafeUrl;
+use ErnestDefoe\Connect\Model\ApiKey;
+use ErnestDefoe\Connect\Model\Hook;
+use ErnestDefoe\Connect\Webhook\EventRegistry;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\EmptyResponse;
 use Laminas\Diactoros\Response\JsonResponse;

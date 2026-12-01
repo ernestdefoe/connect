@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Connect\Rules;
+namespace ErnestDefoe\Connect\Rules;
 
-use Ernestdefoe\Connect\Support\Tags;
-use Ernestdefoe\Connect\Webhook\EventRegistry;
+use ErnestDefoe\Connect\Support\Tags;
+use ErnestDefoe\Connect\Webhook\EventRegistry;
 use Flarum\Group\Group;
 
 /**

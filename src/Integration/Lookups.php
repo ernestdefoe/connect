@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Connect\Integration;
+namespace ErnestDefoe\Connect\Integration;
 
-use Ernestdefoe\Connect\Support\Tags;
-use Ernestdefoe\Connect\Webhook\Audience;
-use Ernestdefoe\Connect\Webhook\Payload;
+use ErnestDefoe\Connect\Support\Tags;
+use ErnestDefoe\Connect\Webhook\Audience;
+use ErnestDefoe\Connect\Webhook\Payload;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\UrlGenerator;
 use Flarum\Post\Post;

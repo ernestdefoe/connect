@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Connect\Rules;
+namespace ErnestDefoe\Connect\Rules;
 
-use Ernestdefoe\Connect\Model\Rule;
+use ErnestDefoe\Connect\Model\Rule;
 use Illuminate\Contracts\Queue\Queue;
 
 /**

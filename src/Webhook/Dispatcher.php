@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Connect\Webhook;
+namespace ErnestDefoe\Connect\Webhook;
 
-use Ernestdefoe\Connect\Model\Hook;
+use ErnestDefoe\Connect\Model\Hook;
 use Flarum\Database\AbstractModel;
 use Illuminate\Contracts\Queue\Queue;
 

@@ -1,15 +1,15 @@
 <?php
 
-namespace Ernestdefoe\Connect\Api\Resource;
+namespace ErnestDefoe\Connect\Api\Resource;
 
 use Closure;
-use Ernestdefoe\Connect\Integration\Actions;
-use Ernestdefoe\Connect\Integration\Errors;
-use Ernestdefoe\Connect\Integration\Hooks;
-use Ernestdefoe\Connect\Integration\Lookups;
-use Ernestdefoe\Connect\Model\ApiKey;
-use Ernestdefoe\Connect\Rules\BuilderOptions;
-use Ernestdefoe\Connect\Webhook\EventRegistry;
+use ErnestDefoe\Connect\Integration\Actions;
+use ErnestDefoe\Connect\Integration\Errors;
+use ErnestDefoe\Connect\Integration\Hooks;
+use ErnestDefoe\Connect\Integration\Lookups;
+use ErnestDefoe\Connect\Model\ApiKey;
+use ErnestDefoe\Connect\Rules\BuilderOptions;
+use ErnestDefoe\Connect\Webhook\EventRegistry;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractResource;
